@@ -14,6 +14,38 @@
         "catalog_id": "tdt-0001"
       },
       {
+        "name": "La 1",
+        "catalog_id": "tdt-0245"
+      },
+      {
+        "name": "La 1",
+        "catalog_id": "tdt-0578"
+      },
+      {
+        "name": "La 1 HD",
+        "catalog_id": "tdt-0580"
+      },
+      {
+        "name": "La 1 FHD",
+        "catalog_id": "tdt-0579"
+      },
+      {
+        "name": "La 1 (-2h)",
+        "catalog_id": "tdt-0246"
+      },
+      {
+        "name": "La 1 (opc.1)",
+        "catalog_id": "tdt-0247"
+      },
+      {
+        "name": "La 1 (opc.2)",
+        "catalog_id": "tdt-0248"
+      },
+      {
+        "name": "La 1 (opc.3)",
+        "catalog_id": "tdt-0249"
+      },
+      {
         "name": "La 2",
         "id": "La2.TV",
         "epgid": "La2.TV",
@@ -23,6 +55,38 @@
         "starover": "stream",
         "internacional": "true",
         "catalog_id": "tdt-0002"
+      },
+      {
+        "name": "La 2",
+        "catalog_id": "tdt-0250"
+      },
+      {
+        "name": "La 2",
+        "catalog_id": "tdt-0581"
+      },
+      {
+        "name": "La 2 HD",
+        "catalog_id": "tdt-0583"
+      },
+      {
+        "name": "La 2 FHD",
+        "catalog_id": "tdt-0582"
+      },
+      {
+        "name": "La 2 (-2h)",
+        "catalog_id": "tdt-0251"
+      },
+      {
+        "name": "La 2 (opc.1)",
+        "catalog_id": "tdt-0252"
+      },
+      {
+        "name": "La 2 (opc.2)",
+        "catalog_id": "tdt-0253"
+      },
+      {
+        "name": "LA2_TOP",
+        "catalog_id": "tdt-0313"
       },
       {
         "name": "Antena 3",
@@ -36,6 +100,38 @@
         "catalog_id": "tdt-0003"
       },
       {
+        "name": "Antena 3",
+        "catalog_id": "tdt-0254"
+      },
+      {
+        "name": "Antena 3",
+        "catalog_id": "tdt-0538"
+      },
+      {
+        "name": "Antena 3 HD",
+        "catalog_id": "tdt-0540"
+      },
+      {
+        "name": "Antena 3 FHD",
+        "catalog_id": "tdt-0539"
+      },
+      {
+        "name": "Antena 3 (-2h)",
+        "catalog_id": "tdt-0255"
+      },
+      {
+        "name": "Antena 3 (opc.1)",
+        "catalog_id": "tdt-0256"
+      },
+      {
+        "name": "Antena 3 (opc.2)",
+        "catalog_id": "tdt-0257"
+      },
+      {
+        "name": "ANTENA3_TOP",
+        "catalog_id": "tdt-0314"
+      },
+      {
         "name": "Cuatro",
         "id": "Cuatro.TV",
         "epgid": "Cuatro.TV",
@@ -45,6 +141,38 @@
         "starover": "",
         "internacional": "false",
         "catalog_id": "tdt-0004"
+      },
+      {
+        "name": "Cuatro",
+        "catalog_id": "tdt-0258"
+      },
+      {
+        "name": "Cuatro",
+        "catalog_id": "tdt-0556"
+      },
+      {
+        "name": "Cuatro HD",
+        "catalog_id": "tdt-0558"
+      },
+      {
+        "name": "Cuatro FHD",
+        "catalog_id": "tdt-0557"
+      },
+      {
+        "name": "Cuatro (-2h)",
+        "catalog_id": "tdt-0259"
+      },
+      {
+        "name": "Cuatro (opc.1)",
+        "catalog_id": "tdt-0260"
+      },
+      {
+        "name": "Cuatro (opc.2)",
+        "catalog_id": "tdt-0261"
+      },
+      {
+        "name": "CUATRO_TOP",
+        "catalog_id": "tdt-0315"
       },
       {
         "name": "Telecinco",
@@ -58,6 +186,38 @@
         "catalog_id": "tdt-0005"
       },
       {
+        "name": "Telecinco",
+        "catalog_id": "tdt-0262"
+      },
+      {
+        "name": "Telecinco",
+        "catalog_id": "tdt-0639"
+      },
+      {
+        "name": "Telecinco HD",
+        "catalog_id": "tdt-0641"
+      },
+      {
+        "name": "Telecinco FHD",
+        "catalog_id": "tdt-0640"
+      },
+      {
+        "name": "Telecinco (-2h)",
+        "catalog_id": "tdt-0263"
+      },
+      {
+        "name": "Telecinco (opc.1)",
+        "catalog_id": "tdt-0264"
+      },
+      {
+        "name": "Telecinco (opc.2)",
+        "catalog_id": "tdt-0265"
+      },
+      {
+        "name": "TELECINCO_TOP",
+        "catalog_id": "tdt-0316"
+      },
+      {
         "name": "laSexta",
         "id": "LaSexta.TV",
         "epgid": "LaSexta.TV",
@@ -67,6 +227,38 @@
         "starover": "true",
         "internacional": "false",
         "catalog_id": "tdt-0006"
+      },
+      {
+        "name": "La Sexta",
+        "catalog_id": "tdt-0266"
+      },
+      {
+        "name": "La Sexta",
+        "catalog_id": "tdt-0585"
+      },
+      {
+        "name": "La Sexta HD",
+        "catalog_id": "tdt-0587"
+      },
+      {
+        "name": "La Sexta FHD",
+        "catalog_id": "tdt-0586"
+      },
+      {
+        "name": "La Sexta (-2h)",
+        "catalog_id": "tdt-0267"
+      },
+      {
+        "name": "La Sexta (opc.1)",
+        "catalog_id": "tdt-0268"
+      },
+      {
+        "name": "La Sexta (opc.2)",
+        "catalog_id": "tdt-0269"
+      },
+      {
+        "name": "LASEXTA_TOP",
+        "catalog_id": "tdt-0317"
       },
       {
         "name": "La Séptima",
@@ -89,6 +281,38 @@
         "catalog_id": "tdt-0008"
       },
       {
+        "name": "Neox",
+        "catalog_id": "tdt-0276"
+      },
+      {
+        "name": "NEOX",
+        "catalog_id": "tdt-0322"
+      },
+      {
+        "name": "Neox",
+        "catalog_id": "tdt-0627"
+      },
+      {
+        "name": "Neox HD",
+        "catalog_id": "tdt-0629"
+      },
+      {
+        "name": "Neox FHD",
+        "catalog_id": "tdt-0628"
+      },
+      {
+        "name": "Neox (-2h)",
+        "catalog_id": "tdt-0277"
+      },
+      {
+        "name": "Neox (opc.1)",
+        "catalog_id": "tdt-0278"
+      },
+      {
+        "name": "Neox (opc.2)",
+        "catalog_id": "tdt-0279"
+      },
+      {
         "name": "Nova",
         "id": "Nova.TV",
         "epgid": "Nova.TV",
@@ -100,6 +324,38 @@
         "catalog_id": "tdt-0009"
       },
       {
+        "name": "Nova",
+        "catalog_id": "tdt-0280"
+      },
+      {
+        "name": "NOVA",
+        "catalog_id": "tdt-0323"
+      },
+      {
+        "name": "Nova",
+        "catalog_id": "tdt-0630"
+      },
+      {
+        "name": "Nova HD",
+        "catalog_id": "tdt-0632"
+      },
+      {
+        "name": "Nova FHD",
+        "catalog_id": "tdt-0631"
+      },
+      {
+        "name": "Nova (-2h)",
+        "catalog_id": "tdt-0281"
+      },
+      {
+        "name": "Nova (opc.1)",
+        "catalog_id": "tdt-0282"
+      },
+      {
+        "name": "Nova (opc.2)",
+        "catalog_id": "tdt-0283"
+      },
+      {
         "name": "Mega",
         "id": "Mega.TV",
         "epgid": "Mega.TV",
@@ -109,6 +365,38 @@
         "starover": "true",
         "internacional": "false",
         "catalog_id": "tdt-0010"
+      },
+      {
+        "name": "MEGA",
+        "catalog_id": "tdt-0272"
+      },
+      {
+        "name": "MEGA",
+        "catalog_id": "tdt-0319"
+      },
+      {
+        "name": "Mega",
+        "catalog_id": "tdt-0613"
+      },
+      {
+        "name": "Mega HD",
+        "catalog_id": "tdt-0615"
+      },
+      {
+        "name": "Mega FHD",
+        "catalog_id": "tdt-0614"
+      },
+      {
+        "name": "MEGA (-2h)",
+        "catalog_id": "tdt-0273"
+      },
+      {
+        "name": "MEGA (opc.1)",
+        "catalog_id": "tdt-0274"
+      },
+      {
+        "name": "MEGA (opc.2)",
+        "catalog_id": "tdt-0275"
       },
       {
         "name": "Atreseries",
@@ -133,6 +421,34 @@
         "catalog_id": "tdt-0012"
       },
       {
+        "name": "FDF",
+        "catalog_id": "tdt-0308"
+      },
+      {
+        "name": "Factoría de Ficción",
+        "catalog_id": "tdt-0512"
+      },
+      {
+        "name": "Factoría de Ficción HD",
+        "catalog_id": "tdt-0513"
+      },
+      {
+        "name": "Factoría de Ficción FHD",
+        "catalog_id": "tdt-0573"
+      },
+      {
+        "name": "FDF (-2h)",
+        "catalog_id": "tdt-0309"
+      },
+      {
+        "name": "FDF (opc.1)",
+        "catalog_id": "tdt-0310"
+      },
+      {
+        "name": "FDF (opc.2)",
+        "catalog_id": "tdt-0311"
+      },
+      {
         "name": "Energy",
         "id": "Energy.TV",
         "epgid": "Energy.TV",
@@ -142,6 +458,38 @@
         "starover": "",
         "internacional": "false",
         "catalog_id": "tdt-0013"
+      },
+      {
+        "name": "Energy",
+        "catalog_id": "tdt-0304"
+      },
+      {
+        "name": "Energy",
+        "catalog_id": "tdt-0326"
+      },
+      {
+        "name": "Energy",
+        "catalog_id": "tdt-0511"
+      },
+      {
+        "name": "Energy HD",
+        "catalog_id": "tdt-0510"
+      },
+      {
+        "name": "Energy FHD",
+        "catalog_id": "tdt-0565"
+      },
+      {
+        "name": "Energy (-2h)",
+        "catalog_id": "tdt-0305"
+      },
+      {
+        "name": "Energy (opc.1)",
+        "catalog_id": "tdt-0306"
+      },
+      {
+        "name": "Energy (opc.2)",
+        "catalog_id": "tdt-0307"
       },
       {
         "name": "Divinity",
@@ -155,6 +503,38 @@
         "catalog_id": "tdt-0014"
       },
       {
+        "name": "Divinity",
+        "catalog_id": "tdt-0294"
+      },
+      {
+        "name": "Divinity",
+        "catalog_id": "tdt-0325"
+      },
+      {
+        "name": "Divinity",
+        "catalog_id": "tdt-0561"
+      },
+      {
+        "name": "Divinity HD",
+        "catalog_id": "tdt-0491"
+      },
+      {
+        "name": "Divinity FHD",
+        "catalog_id": "tdt-0492"
+      },
+      {
+        "name": "Divinity (-2h)",
+        "catalog_id": "tdt-0295"
+      },
+      {
+        "name": "Divinity (opc.1)",
+        "catalog_id": "tdt-0296"
+      },
+      {
+        "name": "Divinity (opc.2)",
+        "catalog_id": "tdt-0297"
+      },
+      {
         "name": "Be Mad",
         "id": "Bemad.TV",
         "epgid": "Bemad.TV",
@@ -164,6 +544,38 @@
         "starover": "",
         "internacional": "false",
         "catalog_id": "tdt-0015"
+      },
+      {
+        "name": "BE MAD",
+        "catalog_id": "tdt-0290"
+      },
+      {
+        "name": "BeMadTV",
+        "catalog_id": "tdt-0321"
+      },
+      {
+        "name": "Be Mad",
+        "catalog_id": "tdt-0542"
+      },
+      {
+        "name": "Be Mad HD",
+        "catalog_id": "tdt-0544"
+      },
+      {
+        "name": "Be Mad FHD",
+        "catalog_id": "tdt-0543"
+      },
+      {
+        "name": "BE MAD (-2h)",
+        "catalog_id": "tdt-0291"
+      },
+      {
+        "name": "BE MAD (opc.1)",
+        "catalog_id": "tdt-0292"
+      },
+      {
+        "name": "BE MAD (opc.2)",
+        "catalog_id": "tdt-0293"
       },
       {
         "name": "DMAX",
@@ -176,6 +588,26 @@
         "catalog_id": "tdt-0016"
       },
       {
+        "name": "DMAX",
+        "catalog_id": "tdt-0563"
+      },
+      {
+        "name": "DMAX HD",
+        "catalog_id": "tdt-0494"
+      },
+      {
+        "name": "DMAX FHD",
+        "catalog_id": "tdt-0495"
+      },
+      {
+        "name": "DMAX (opc.1)",
+        "catalog_id": "tdt-0300"
+      },
+      {
+        "name": "DMAX (opc.2)",
+        "catalog_id": "tdt-0301"
+      },
+      {
         "name": "TRECE",
         "id": "13.TV",
         "epgid": "13.TV",
@@ -186,6 +618,30 @@
         "catalog_id": "tdt-0017"
       },
       {
+        "name": "TRECE",
+        "catalog_id": "tdt-0335"
+      },
+      {
+        "name": "Trece",
+        "catalog_id": "tdt-0648"
+      },
+      {
+        "name": "Trece HD",
+        "catalog_id": "tdt-0515"
+      },
+      {
+        "name": "Trece FHD",
+        "catalog_id": "tdt-0514"
+      },
+      {
+        "name": "TR3CE (opc.1)",
+        "catalog_id": "tdt-0288"
+      },
+      {
+        "name": "TR3CE (opc.2)",
+        "catalog_id": "tdt-0289"
+      },
+      {
         "name": "El Toro TV",
         "id": "ElToroTV.TV",
         "epgid": "ElToroTV.TV",
@@ -194,6 +650,22 @@
         "starover": "",
         "internacional": "true",
         "catalog_id": "tdt-0018"
+      },
+      {
+        "name": "EL_TORO_TV_HD",
+        "catalog_id": "tdt-0336"
+      },
+      {
+        "name": "El Toro TV HD",
+        "catalog_id": "tdt-0564"
+      },
+      {
+        "name": "El toro TV (opc.1)",
+        "catalog_id": "tdt-0302"
+      },
+      {
+        "name": "El toro TV (opc.2)",
+        "catalog_id": "tdt-0303"
       },
       {
         "name": "RNE para todos",
@@ -2462,106 +2934,6 @@
         "catalog_id": "tdt-0244"
       },
       {
-        "name": "La 1",
-        "catalog_id": "tdt-0245"
-      },
-      {
-        "name": "La 1 (-2h)",
-        "catalog_id": "tdt-0246"
-      },
-      {
-        "name": "La 1 (opc.1)",
-        "catalog_id": "tdt-0247"
-      },
-      {
-        "name": "La 1 (opc.2)",
-        "catalog_id": "tdt-0248"
-      },
-      {
-        "name": "La 1 (opc.3)",
-        "catalog_id": "tdt-0249"
-      },
-      {
-        "name": "La 2",
-        "catalog_id": "tdt-0250"
-      },
-      {
-        "name": "La 2 (-2h)",
-        "catalog_id": "tdt-0251"
-      },
-      {
-        "name": "La 2 (opc.1)",
-        "catalog_id": "tdt-0252"
-      },
-      {
-        "name": "La 2 (opc.2)",
-        "catalog_id": "tdt-0253"
-      },
-      {
-        "name": "Antena 3",
-        "catalog_id": "tdt-0254"
-      },
-      {
-        "name": "Antena 3 (-2h)",
-        "catalog_id": "tdt-0255"
-      },
-      {
-        "name": "Antena 3 (opc.1)",
-        "catalog_id": "tdt-0256"
-      },
-      {
-        "name": "Antena 3 (opc.2)",
-        "catalog_id": "tdt-0257"
-      },
-      {
-        "name": "Cuatro",
-        "catalog_id": "tdt-0258"
-      },
-      {
-        "name": "Cuatro (-2h)",
-        "catalog_id": "tdt-0259"
-      },
-      {
-        "name": "Cuatro (opc.1)",
-        "catalog_id": "tdt-0260"
-      },
-      {
-        "name": "Cuatro (opc.2)",
-        "catalog_id": "tdt-0261"
-      },
-      {
-        "name": "Telecinco",
-        "catalog_id": "tdt-0262"
-      },
-      {
-        "name": "Telecinco (-2h)",
-        "catalog_id": "tdt-0263"
-      },
-      {
-        "name": "Telecinco (opc.1)",
-        "catalog_id": "tdt-0264"
-      },
-      {
-        "name": "Telecinco (opc.2)",
-        "catalog_id": "tdt-0265"
-      },
-      {
-        "name": "La Sexta",
-        "catalog_id": "tdt-0266"
-      },
-      {
-        "name": "La Sexta (-2h)",
-        "catalog_id": "tdt-0267"
-      },
-      {
-        "name": "La Sexta (opc.1)",
-        "catalog_id": "tdt-0268"
-      },
-      {
-        "name": "La Sexta (opc.2)",
-        "catalog_id": "tdt-0269"
-      },
-      {
         "name": "24 Horas (opc.1)",
         "catalog_id": "tdt-0270"
       },
@@ -2570,56 +2942,24 @@
         "catalog_id": "tdt-0271"
       },
       {
-        "name": "MEGA",
-        "catalog_id": "tdt-0272"
+        "name": "Ten",
+        "catalog_id": "tdt-0284"
       },
       {
-        "name": "MEGA (-2h)",
-        "catalog_id": "tdt-0273"
-      },
-      {
-        "name": "MEGA (opc.1)",
-        "catalog_id": "tdt-0274"
-      },
-      {
-        "name": "MEGA (opc.2)",
-        "catalog_id": "tdt-0275"
-      },
-      {
-        "name": "Neox",
-        "catalog_id": "tdt-0276"
-      },
-      {
-        "name": "Neox (-2h)",
-        "catalog_id": "tdt-0277"
-      },
-      {
-        "name": "Neox (opc.1)",
-        "catalog_id": "tdt-0278"
-      },
-      {
-        "name": "Neox (opc.2)",
-        "catalog_id": "tdt-0279"
-      },
-      {
-        "name": "Nova",
-        "catalog_id": "tdt-0280"
-      },
-      {
-        "name": "Nova (-2h)",
-        "catalog_id": "tdt-0281"
-      },
-      {
-        "name": "Nova (opc.1)",
-        "catalog_id": "tdt-0282"
-      },
-      {
-        "name": "Nova (opc.2)",
-        "catalog_id": "tdt-0283"
+        "name": "TEN",
+        "catalog_id": "tdt-0320"
       },
       {
         "name": "Ten",
-        "catalog_id": "tdt-0284"
+        "catalog_id": "tdt-0644"
+      },
+      {
+        "name": "Ten HD",
+        "catalog_id": "tdt-0488"
+      },
+      {
+        "name": "Ten FHD",
+        "catalog_id": "tdt-0489"
       },
       {
         "name": "Ten (-2h)",
@@ -2634,44 +2974,16 @@
         "catalog_id": "tdt-0287"
       },
       {
-        "name": "TR3CE (opc.1)",
-        "catalog_id": "tdt-0288"
+        "name": "DKISS",
+        "catalog_id": "tdt-0318"
       },
       {
-        "name": "TR3CE (opc.2)",
-        "catalog_id": "tdt-0289"
+        "name": "DKiss",
+        "catalog_id": "tdt-0562"
       },
       {
-        "name": "BE MAD",
-        "catalog_id": "tdt-0290"
-      },
-      {
-        "name": "BE MAD (-2h)",
-        "catalog_id": "tdt-0291"
-      },
-      {
-        "name": "BE MAD (opc.1)",
-        "catalog_id": "tdt-0292"
-      },
-      {
-        "name": "BE MAD (opc.2)",
-        "catalog_id": "tdt-0293"
-      },
-      {
-        "name": "Divinity",
-        "catalog_id": "tdt-0294"
-      },
-      {
-        "name": "Divinity (-2h)",
-        "catalog_id": "tdt-0295"
-      },
-      {
-        "name": "Divinity (opc.1)",
-        "catalog_id": "tdt-0296"
-      },
-      {
-        "name": "Divinity (opc.2)",
-        "catalog_id": "tdt-0297"
+        "name": "DKiss FHD",
+        "catalog_id": "tdt-0490"
       },
       {
         "name": "DKISS (opc.1)",
@@ -2682,112 +2994,12 @@
         "catalog_id": "tdt-0299"
       },
       {
-        "name": "DMAX (opc.1)",
-        "catalog_id": "tdt-0300"
-      },
-      {
-        "name": "DMAX (opc.2)",
-        "catalog_id": "tdt-0301"
-      },
-      {
-        "name": "El toro TV (opc.1)",
-        "catalog_id": "tdt-0302"
-      },
-      {
-        "name": "El toro TV (opc.2)",
-        "catalog_id": "tdt-0303"
-      },
-      {
-        "name": "Energy",
-        "catalog_id": "tdt-0304"
-      },
-      {
-        "name": "Energy (-2h)",
-        "catalog_id": "tdt-0305"
-      },
-      {
-        "name": "Energy (opc.1)",
-        "catalog_id": "tdt-0306"
-      },
-      {
-        "name": "Energy (opc.2)",
-        "catalog_id": "tdt-0307"
-      },
-      {
-        "name": "FDF",
-        "catalog_id": "tdt-0308"
-      },
-      {
-        "name": "FDF (-2h)",
-        "catalog_id": "tdt-0309"
-      },
-      {
-        "name": "FDF (opc.1)",
-        "catalog_id": "tdt-0310"
-      },
-      {
-        "name": "FDF (opc.2)",
-        "catalog_id": "tdt-0311"
-      },
-      {
         "name": "La1_Madrid",
         "catalog_id": "tdt-0312"
       },
       {
-        "name": "LA2_TOP",
-        "catalog_id": "tdt-0313"
-      },
-      {
-        "name": "ANTENA3_TOP",
-        "catalog_id": "tdt-0314"
-      },
-      {
-        "name": "CUATRO_TOP",
-        "catalog_id": "tdt-0315"
-      },
-      {
-        "name": "TELECINCO_TOP",
-        "catalog_id": "tdt-0316"
-      },
-      {
-        "name": "LASEXTA_TOP",
-        "catalog_id": "tdt-0317"
-      },
-      {
-        "name": "DKISS",
-        "catalog_id": "tdt-0318"
-      },
-      {
-        "name": "MEGA",
-        "catalog_id": "tdt-0319"
-      },
-      {
-        "name": "TEN",
-        "catalog_id": "tdt-0320"
-      },
-      {
-        "name": "BeMadTV",
-        "catalog_id": "tdt-0321"
-      },
-      {
-        "name": "NEOX",
-        "catalog_id": "tdt-0322"
-      },
-      {
-        "name": "NOVA",
-        "catalog_id": "tdt-0323"
-      },
-      {
         "name": "FDF_TOP",
         "catalog_id": "tdt-0324"
-      },
-      {
-        "name": "Divinity",
-        "catalog_id": "tdt-0325"
-      },
-      {
-        "name": "Energy",
-        "catalog_id": "tdt-0326"
       },
       {
         "name": "Aragon_TV",
@@ -2820,14 +3032,6 @@
       {
         "name": "Canal_Parlamento",
         "catalog_id": "tdt-0334"
-      },
-      {
-        "name": "TRECE",
-        "catalog_id": "tdt-0335"
-      },
-      {
-        "name": "EL_TORO_TV_HD",
-        "catalog_id": "tdt-0336"
       },
       {
         "name": "Blommberg_HD",
@@ -3434,36 +3638,8 @@
         "catalog_id": "tdt-0487"
       },
       {
-        "name": "Ten HD",
-        "catalog_id": "tdt-0488"
-      },
-      {
-        "name": "Ten FHD",
-        "catalog_id": "tdt-0489"
-      },
-      {
-        "name": "DKiss FHD",
-        "catalog_id": "tdt-0490"
-      },
-      {
-        "name": "Divinity HD",
-        "catalog_id": "tdt-0491"
-      },
-      {
-        "name": "Divinity FHD",
-        "catalog_id": "tdt-0492"
-      },
-      {
         "name": "Canal Cocina HD",
         "catalog_id": "tdt-0493"
-      },
-      {
-        "name": "DMAX HD",
-        "catalog_id": "tdt-0494"
-      },
-      {
-        "name": "DMAX FHD",
-        "catalog_id": "tdt-0495"
       },
       {
         "name": "LaLiga Replay info FHD",
@@ -3520,30 +3696,6 @@
       {
         "name": "LaLiga Replay English 2 FHD",
         "catalog_id": "tdt-0509"
-      },
-      {
-        "name": "Energy HD",
-        "catalog_id": "tdt-0510"
-      },
-      {
-        "name": "Energy",
-        "catalog_id": "tdt-0511"
-      },
-      {
-        "name": "Factoría de Ficción",
-        "catalog_id": "tdt-0512"
-      },
-      {
-        "name": "Factoría de Ficción HD",
-        "catalog_id": "tdt-0513"
-      },
-      {
-        "name": "Trece FHD",
-        "catalog_id": "tdt-0514"
-      },
-      {
-        "name": "Trece HD",
-        "catalog_id": "tdt-0515"
       },
       {
         "name": "VinTV HD",
@@ -3634,32 +3786,8 @@
         "catalog_id": "tdt-0537"
       },
       {
-        "name": "Antena 3",
-        "catalog_id": "tdt-0538"
-      },
-      {
-        "name": "Antena 3 FHD",
-        "catalog_id": "tdt-0539"
-      },
-      {
-        "name": "Antena 3 HD",
-        "catalog_id": "tdt-0540"
-      },
-      {
         "name": "Baby TV",
         "catalog_id": "tdt-0541"
-      },
-      {
-        "name": "Be Mad",
-        "catalog_id": "tdt-0542"
-      },
-      {
-        "name": "Be Mad FHD",
-        "catalog_id": "tdt-0543"
-      },
-      {
-        "name": "Be Mad HD",
-        "catalog_id": "tdt-0544"
       },
       {
         "name": "Betis TV FHD",
@@ -3706,44 +3834,12 @@
         "catalog_id": "tdt-0555"
       },
       {
-        "name": "Cuatro",
-        "catalog_id": "tdt-0556"
-      },
-      {
-        "name": "Cuatro FHD",
-        "catalog_id": "tdt-0557"
-      },
-      {
-        "name": "Cuatro HD",
-        "catalog_id": "tdt-0558"
-      },
-      {
         "name": "Dark",
         "catalog_id": "tdt-0559"
       },
       {
         "name": "Dark FHD",
         "catalog_id": "tdt-0560"
-      },
-      {
-        "name": "Divinity",
-        "catalog_id": "tdt-0561"
-      },
-      {
-        "name": "DKiss",
-        "catalog_id": "tdt-0562"
-      },
-      {
-        "name": "DMAX",
-        "catalog_id": "tdt-0563"
-      },
-      {
-        "name": "El Toro TV HD",
-        "catalog_id": "tdt-0564"
-      },
-      {
-        "name": "Energy FHD",
-        "catalog_id": "tdt-0565"
       },
       {
         "name": "Escapa TV FHD",
@@ -3774,10 +3870,6 @@
         "catalog_id": "tdt-0572"
       },
       {
-        "name": "Factoría de Ficción FHD",
-        "catalog_id": "tdt-0573"
-      },
-      {
         "name": "Gol Play",
         "catalog_id": "tdt-0574"
       },
@@ -3794,44 +3886,8 @@
         "catalog_id": "tdt-0577"
       },
       {
-        "name": "La 1",
-        "catalog_id": "tdt-0578"
-      },
-      {
-        "name": "La 1 FHD",
-        "catalog_id": "tdt-0579"
-      },
-      {
-        "name": "La 1 HD",
-        "catalog_id": "tdt-0580"
-      },
-      {
-        "name": "La 2",
-        "catalog_id": "tdt-0581"
-      },
-      {
-        "name": "La 2 FHD",
-        "catalog_id": "tdt-0582"
-      },
-      {
-        "name": "La 2 HD",
-        "catalog_id": "tdt-0583"
-      },
-      {
         "name": "Dark HD",
         "catalog_id": "tdt-0584"
-      },
-      {
-        "name": "La Sexta",
-        "catalog_id": "tdt-0585"
-      },
-      {
-        "name": "La Sexta FHD",
-        "catalog_id": "tdt-0586"
-      },
-      {
-        "name": "La Sexta HD",
-        "catalog_id": "tdt-0587"
       },
       {
         "name": "LaLiga TV Hypermotion",
@@ -3934,18 +3990,6 @@
         "catalog_id": "tdt-0612"
       },
       {
-        "name": "Mega",
-        "catalog_id": "tdt-0613"
-      },
-      {
-        "name": "Mega FHD",
-        "catalog_id": "tdt-0614"
-      },
-      {
-        "name": "Mega HD",
-        "catalog_id": "tdt-0615"
-      },
-      {
         "name": "Mezzo Live",
         "catalog_id": "tdt-0616"
       },
@@ -3990,30 +4034,6 @@
         "catalog_id": "tdt-0626"
       },
       {
-        "name": "Neox",
-        "catalog_id": "tdt-0627"
-      },
-      {
-        "name": "Neox FHD",
-        "catalog_id": "tdt-0628"
-      },
-      {
-        "name": "Neox HD",
-        "catalog_id": "tdt-0629"
-      },
-      {
-        "name": "Nova",
-        "catalog_id": "tdt-0630"
-      },
-      {
-        "name": "Nova FHD",
-        "catalog_id": "tdt-0631"
-      },
-      {
-        "name": "Nova HD",
-        "catalog_id": "tdt-0632"
-      },
-      {
         "name": "Real Madrid TV",
         "catalog_id": "tdt-0633"
       },
@@ -4038,28 +4058,12 @@
         "catalog_id": "tdt-0638"
       },
       {
-        "name": "Telecinco",
-        "catalog_id": "tdt-0639"
-      },
-      {
-        "name": "Telecinco FHD",
-        "catalog_id": "tdt-0640"
-      },
-      {
-        "name": "Telecinco HD",
-        "catalog_id": "tdt-0641"
-      },
-      {
         "name": "Teledeporte",
         "catalog_id": "tdt-0642"
       },
       {
         "name": "Teledeporte FHD",
         "catalog_id": "tdt-0643"
-      },
-      {
-        "name": "Ten",
-        "catalog_id": "tdt-0644"
       },
       {
         "name": "Torolé",
@@ -4072,10 +4076,6 @@
       {
         "name": "Torolé HD",
         "catalog_id": "tdt-0647"
-      },
-      {
-        "name": "Trece",
-        "catalog_id": "tdt-0648"
       },
       {
         "name": "Ubeat FHD",
