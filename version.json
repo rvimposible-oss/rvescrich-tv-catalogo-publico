@@ -1,12 +1,12 @@
 {
-  "version": 4,
+  "version": 5,
   "app": "rvescrich+ TV",
-  "fecha_actualizacion": "2026-12-10T11:00:11.733740+00:00",
+  "fecha_actualizacion": "2026-12-10T12:48:00.642542+00:00",
   "archivos": {
     "catalogo_publico.json": {
       "ruta": "catalogo_publico.json",
-      "bytes": 199064,
-      "sha256": "1f696300f751a1af27caad9e0d7e8e8fd65245d75388dd38100ce8ef5eec3357"
+      "bytes": 200371,
+      "sha256": "519b706d19da7b2d4038e442349b1eb744a79405f1666e68fb61ac1a1c97a985"
     }
   }
 }

@@ -4625,15 +4625,18 @@
       },
       {
         "name": "M+ Vamos 2 FHD",
-        "catalog_id": "movistar-0032"
+        "catalog_id": "movistar-0032",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VAM2HD"
       },
       {
         "name": "M+ Vamos 2 HD",
-        "catalog_id": "movistar-0033"
+        "catalog_id": "movistar-0033",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VAM2HD"
       },
       {
         "name": "M+ Vamos 2",
-        "catalog_id": "movistar-0034"
+        "catalog_id": "movistar-0034",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VAM2HD"
       },
       {
         "name": "M+ Vamos 3 FHD",
@@ -4677,11 +4680,13 @@
       },
       {
         "name": "Primera Federacion FHD (Movistar+)",
-        "catalog_id": "movistar-0045"
+        "catalog_id": "movistar-0045",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MCOPA"
       },
       {
         "name": "M+ Primera RFEF",
-        "catalog_id": "movistar-0046"
+        "catalog_id": "movistar-0046",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MCOPA"
       },
       {
         "name": "Movistar Plus+ 2 FHD",
@@ -4697,15 +4702,18 @@
       },
       {
         "name": "M+ #Vamos",
-        "catalog_id": "movistar-0050"
+        "catalog_id": "movistar-0050",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VAMOHD"
       },
       {
         "name": "M+ #Vamos FHD",
-        "catalog_id": "movistar-0051"
+        "catalog_id": "movistar-0051",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VAMOHD"
       },
       {
         "name": "M+ #Vamos HD",
-        "catalog_id": "movistar-0052"
+        "catalog_id": "movistar-0052",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VAMOHD"
       },
       {
         "name": "M+ Clàsicos",
@@ -4777,15 +4785,18 @@
       },
       {
         "name": "M+ Ellas #V",
-        "catalog_id": "movistar-0070"
+        "catalog_id": "movistar-0070",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MELLVH"
       },
       {
         "name": "M+ Ellas #V FHD",
-        "catalog_id": "movistar-0071"
+        "catalog_id": "movistar-0071",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MELLVH"
       },
       {
         "name": "M+ Ellas #V HD",
-        "catalog_id": "movistar-0072"
+        "catalog_id": "movistar-0072",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MELLVH"
       },
       {
         "name": "M+ Golf",
@@ -4937,27 +4948,33 @@
       },
       {
         "name": "M+ Hits",
-        "catalog_id": "movistar-0110"
+        "catalog_id": "movistar-0110",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MHITSH"
       },
       {
         "name": "M+ Hits FHD",
-        "catalog_id": "movistar-0111"
+        "catalog_id": "movistar-0111",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MHITSH"
       },
       {
         "name": "M+ Hits HD",
-        "catalog_id": "movistar-0112"
+        "catalog_id": "movistar-0112",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MHITSH"
       },
       {
         "name": "Movistar Plus+",
-        "catalog_id": "movistar-0113"
+        "catalog_id": "movistar-0113",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MPLUHD"
       },
       {
         "name": "Movistar Plus+ FHD",
-        "catalog_id": "movistar-0114"
+        "catalog_id": "movistar-0114",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MPLUHD"
       },
       {
         "name": "Movistar Plus+ HD",
-        "catalog_id": "movistar-0115"
+        "catalog_id": "movistar-0115",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MPLUHD"
       }
     ]
   },
