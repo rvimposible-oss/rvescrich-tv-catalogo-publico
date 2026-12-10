@@ -15,11 +15,13 @@
       },
       {
         "name": "La 1",
-        "catalog_id": "tdt-0245"
+        "catalog_id": "tdt-0245",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TVEHD"
       },
       {
         "name": "La 1",
-        "catalog_id": "tdt-0578"
+        "catalog_id": "tdt-0578",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TVEHD"
       },
       {
         "name": "La 1 HD",
@@ -58,11 +60,13 @@
       },
       {
         "name": "La 2",
-        "catalog_id": "tdt-0250"
+        "catalog_id": "tdt-0250",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/LA2HD"
       },
       {
         "name": "La 2",
-        "catalog_id": "tdt-0581"
+        "catalog_id": "tdt-0581",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/LA2HD"
       },
       {
         "name": "La 2 HD",
@@ -101,11 +105,13 @@
       },
       {
         "name": "Antena 3",
-        "catalog_id": "tdt-0254"
+        "catalog_id": "tdt-0254",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/A3HD"
       },
       {
         "name": "Antena 3",
-        "catalog_id": "tdt-0538"
+        "catalog_id": "tdt-0538",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/A3HD"
       },
       {
         "name": "Antena 3 HD",
@@ -144,11 +150,13 @@
       },
       {
         "name": "Cuatro",
-        "catalog_id": "tdt-0258"
+        "catalog_id": "tdt-0258",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/C4HD"
       },
       {
         "name": "Cuatro",
-        "catalog_id": "tdt-0556"
+        "catalog_id": "tdt-0556",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/C4HD"
       },
       {
         "name": "Cuatro HD",
@@ -230,11 +238,13 @@
       },
       {
         "name": "La Sexta",
-        "catalog_id": "tdt-0266"
+        "catalog_id": "tdt-0266",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
       },
       {
         "name": "La Sexta",
-        "catalog_id": "tdt-0585"
+        "catalog_id": "tdt-0585",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
       },
       {
         "name": "La Sexta HD",
@@ -282,15 +292,18 @@
       },
       {
         "name": "Neox",
-        "catalog_id": "tdt-0276"
+        "catalog_id": "tdt-0276",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NEOXHD"
       },
       {
         "name": "NEOX",
-        "catalog_id": "tdt-0322"
+        "catalog_id": "tdt-0322",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NEOXHD"
       },
       {
         "name": "Neox",
-        "catalog_id": "tdt-0627"
+        "catalog_id": "tdt-0627",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NEOXHD"
       },
       {
         "name": "Neox HD",
@@ -325,15 +338,18 @@
       },
       {
         "name": "Nova",
-        "catalog_id": "tdt-0280"
+        "catalog_id": "tdt-0280",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NOVAHD"
       },
       {
         "name": "NOVA",
-        "catalog_id": "tdt-0323"
+        "catalog_id": "tdt-0323",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NOVAHD"
       },
       {
         "name": "Nova",
-        "catalog_id": "tdt-0630"
+        "catalog_id": "tdt-0630",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NOVAHD"
       },
       {
         "name": "Nova HD",
@@ -368,15 +384,18 @@
       },
       {
         "name": "MEGA",
-        "catalog_id": "tdt-0272"
+        "catalog_id": "tdt-0272",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MEGAHD"
       },
       {
         "name": "MEGA",
-        "catalog_id": "tdt-0319"
+        "catalog_id": "tdt-0319",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MEGAHD"
       },
       {
         "name": "Mega",
-        "catalog_id": "tdt-0613"
+        "catalog_id": "tdt-0613",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MEGAHD"
       },
       {
         "name": "Mega HD",
@@ -422,7 +441,8 @@
       },
       {
         "name": "FDF",
-        "catalog_id": "tdt-0308"
+        "catalog_id": "tdt-0308",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/FDFIHD"
       },
       {
         "name": "Factoría de Ficción",
@@ -461,15 +481,18 @@
       },
       {
         "name": "Energy",
-        "catalog_id": "tdt-0304"
+        "catalog_id": "tdt-0304",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ENERHD"
       },
       {
         "name": "Energy",
-        "catalog_id": "tdt-0326"
+        "catalog_id": "tdt-0326",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ENERHD"
       },
       {
         "name": "Energy",
-        "catalog_id": "tdt-0511"
+        "catalog_id": "tdt-0511",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ENERHD"
       },
       {
         "name": "Energy HD",
@@ -504,15 +527,18 @@
       },
       {
         "name": "Divinity",
-        "catalog_id": "tdt-0294"
+        "catalog_id": "tdt-0294",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DIVIHD"
       },
       {
         "name": "Divinity",
-        "catalog_id": "tdt-0325"
+        "catalog_id": "tdt-0325",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DIVIHD"
       },
       {
         "name": "Divinity",
-        "catalog_id": "tdt-0561"
+        "catalog_id": "tdt-0561",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DIVIHD"
       },
       {
         "name": "Divinity HD",
@@ -589,7 +615,8 @@
       },
       {
         "name": "DMAX",
-        "catalog_id": "tdt-0563"
+        "catalog_id": "tdt-0563",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DCRMAX"
       },
       {
         "name": "DMAX HD",
@@ -2943,15 +2970,18 @@
       },
       {
         "name": "Ten",
-        "catalog_id": "tdt-0284"
+        "catalog_id": "tdt-0284",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "TEN",
-        "catalog_id": "tdt-0320"
+        "catalog_id": "tdt-0320",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "Ten",
-        "catalog_id": "tdt-0644"
+        "catalog_id": "tdt-0644",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "Ten HD",
@@ -2975,11 +3005,13 @@
       },
       {
         "name": "DKISS",
-        "catalog_id": "tdt-0318"
+        "catalog_id": "tdt-0318",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DKISS"
       },
       {
         "name": "DKiss",
-        "catalog_id": "tdt-0562"
+        "catalog_id": "tdt-0562",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DKISS"
       },
       {
         "name": "DKiss FHD",
@@ -3023,7 +3055,8 @@
       },
       {
         "name": "VEO7",
-        "catalog_id": "tdt-0332"
+        "catalog_id": "tdt-0332",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VEO7HD"
       },
       {
         "name": "Canal_24h",
@@ -3339,7 +3372,8 @@
       },
       {
         "name": "Veo7",
-        "catalog_id": "tdt-0413"
+        "catalog_id": "tdt-0413",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VEO7HD"
       },
       {
         "name": "Rally.TV FHD",
@@ -3367,7 +3401,8 @@
       },
       {
         "name": "Mezzo",
-        "catalog_id": "tdt-0420"
+        "catalog_id": "tdt-0420",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MEZZHD"
       },
       {
         "name": "Andalucía Cocina",
@@ -3787,7 +3822,8 @@
       },
       {
         "name": "Baby TV",
-        "catalog_id": "tdt-0541"
+        "catalog_id": "tdt-0541",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BABY"
       },
       {
         "name": "Betis TV FHD",
@@ -3823,7 +3859,8 @@
       },
       {
         "name": "Comedy Central",
-        "catalog_id": "tdt-0553"
+        "catalog_id": "tdt-0553",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/COCEHD"
       },
       {
         "name": "Comedy Central FHD",
@@ -3847,7 +3884,8 @@
       },
       {
         "name": "Eurosport 1",
-        "catalog_id": "tdt-0567"
+        "catalog_id": "tdt-0567",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ESPHD"
       },
       {
         "name": "Eurosport 1 FHD",
@@ -3859,7 +3897,8 @@
       },
       {
         "name": "Eurosport 2",
-        "catalog_id": "tdt-0570"
+        "catalog_id": "tdt-0570",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/EUS2HD"
       },
       {
         "name": "Eurosport 2 FHD",
@@ -3999,7 +4038,8 @@
       },
       {
         "name": "MTV",
-        "catalog_id": "tdt-0618"
+        "catalog_id": "tdt-0618",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MTV"
       },
       {
         "name": "MTV FHD",
@@ -4059,7 +4099,8 @@
       },
       {
         "name": "Teledeporte",
-        "catalog_id": "tdt-0642"
+        "catalog_id": "tdt-0642",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TDEPHD"
       },
       {
         "name": "Teledeporte FHD",
@@ -4236,7 +4277,8 @@
       },
       {
         "name": "Baby TV",
-        "catalog_id": "para-los-peques-0009"
+        "catalog_id": "para-los-peques-0009",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BABY"
       },
       {
         "name": "Baby TV (-2h)",
@@ -4244,7 +4286,8 @@
       },
       {
         "name": "Boing",
-        "catalog_id": "para-los-peques-0011"
+        "catalog_id": "para-los-peques-0011",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
       },
       {
         "name": "Boing (opc.1)",
@@ -4256,7 +4299,8 @@
       },
       {
         "name": "Clan TVE",
-        "catalog_id": "para-los-peques-0014"
+        "catalog_id": "para-los-peques-0014",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/CLANHD"
       },
       {
         "name": "Clan TVE (-2h)",
@@ -4272,7 +4316,8 @@
       },
       {
         "name": "Disney Channel",
-        "catalog_id": "para-los-peques-0018"
+        "catalog_id": "para-los-peques-0018",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DCH"
       },
       {
         "name": "Disney Channel (-2h)",
@@ -4332,7 +4377,8 @@
       },
       {
         "name": "Boing",
-        "catalog_id": "para-los-peques-0033"
+        "catalog_id": "para-los-peques-0033",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
       },
       {
         "name": "DISNEY_CHANNEL",
@@ -4372,11 +4418,13 @@
       },
       {
         "name": "Boing",
-        "catalog_id": "para-los-peques-0043"
+        "catalog_id": "para-los-peques-0043",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
       },
       {
         "name": "Clan TVE",
-        "catalog_id": "para-los-peques-0044"
+        "catalog_id": "para-los-peques-0044",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/CLANHD"
       },
       {
         "name": "Clan TVE FHD",
@@ -4392,7 +4440,8 @@
       },
       {
         "name": "DreamWorks",
-        "catalog_id": "para-los-peques-0048"
+        "catalog_id": "para-los-peques-0048",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DWSPHD"
       },
       {
         "name": "DreamWorks FHD",
@@ -4412,7 +4461,8 @@
       },
       {
         "name": "Nickelodeon",
-        "catalog_id": "para-los-peques-0053"
+        "catalog_id": "para-los-peques-0053",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NICKHD"
       },
       {
         "name": "Nickelodeon FHD",
@@ -5750,7 +5800,8 @@
       },
       {
         "name": "Discovery",
-        "catalog_id": "documentales-0051"
+        "catalog_id": "documentales-0051",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DSCHD"
       },
       {
         "name": "Discovery (-2h)",
@@ -5766,7 +5817,8 @@
       },
       {
         "name": "DKISS",
-        "catalog_id": "documentales-0055"
+        "catalog_id": "documentales-0055",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DKISS"
       },
       {
         "name": "DKISS (-2h)",
@@ -5774,7 +5826,8 @@
       },
       {
         "name": "DMAX",
-        "catalog_id": "documentales-0057"
+        "catalog_id": "documentales-0057",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DCRMAX"
       },
       {
         "name": "DMAX (-2h)",
@@ -5846,7 +5899,8 @@
       },
       {
         "name": "National Geographic",
-        "catalog_id": "documentales-0075"
+        "catalog_id": "documentales-0075",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NATGHD"
       },
       {
         "name": "National Geographic (-2h)",
@@ -5954,7 +6008,8 @@
       },
       {
         "name": "Caza y Pesca",
-        "catalog_id": "documentales-0102"
+        "catalog_id": "documentales-0102",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/CAZHD"
       },
       {
         "name": "Caza y Pesca FHD",
@@ -6026,7 +6081,8 @@
       },
       {
         "name": "Nat Geo Wild",
-        "catalog_id": "documentales-0120"
+        "catalog_id": "documentales-0120",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NATWHD"
       },
       {
         "name": "Nat Geo Wild FHD",
@@ -6064,12 +6120,14 @@
       {
         "name": "TCM",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0001"
+        "catalog_id": "cine-y-series-0001",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TCMHD"
       },
       {
         "name": "TCM",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0002"
+        "catalog_id": "cine-y-series-0002",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TCMHD"
       },
       {
         "name": "COSMOPOLITAN",
@@ -6119,7 +6177,8 @@
       {
         "name": "Atreseries",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0012"
+        "catalog_id": "cine-y-series-0012",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ATREHD"
       },
       {
         "name": "AMC_LIVING",
@@ -6204,7 +6263,8 @@
       {
         "name": "SYFY",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0029"
+        "catalog_id": "cine-y-series-0029",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SYFYHD"
       },
       {
         "name": "CALLE13",
@@ -6214,7 +6274,8 @@
       {
         "name": "AXN",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0031"
+        "catalog_id": "cine-y-series-0031",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/AXNHD"
       },
       {
         "name": "AXNMOVIES",
@@ -6254,7 +6315,8 @@
       {
         "name": "Atreseries",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0039"
+        "catalog_id": "cine-y-series-0039",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ATREHD"
       },
       {
         "name": "Atreseries (-2h)",
@@ -6354,7 +6416,8 @@
       {
         "name": "COSMO",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0059"
+        "catalog_id": "cine-y-series-0059",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/COSMHD"
       },
       {
         "name": "COSMO (-2h)",
@@ -6484,7 +6547,8 @@
       {
         "name": "TCM",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0085"
+        "catalog_id": "cine-y-series-0085",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TCMHD"
       },
       {
         "name": "TCM (-2h)",
@@ -6504,7 +6568,8 @@
       {
         "name": "Warner TV",
         "extension": "mpd",
-        "catalog_id": "cine-y-series-0089"
+        "catalog_id": "cine-y-series-0089",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TNTHD"
       },
       {
         "name": "Warner TV (-2h)",
@@ -6792,7 +6857,8 @@
       },
       {
         "name": "Atreseries",
-        "catalog_id": "cine-y-series-0159"
+        "catalog_id": "cine-y-series-0159",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ATREHD"
       },
       {
         "name": "Atreseries FHD",
@@ -6804,7 +6870,8 @@
       },
       {
         "name": "AXN",
-        "catalog_id": "cine-y-series-0162"
+        "catalog_id": "cine-y-series-0162",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/AXNHD"
       },
       {
         "name": "AXN FHD",
@@ -6816,7 +6883,8 @@
       },
       {
         "name": "AXN Movies",
-        "catalog_id": "cine-y-series-0165"
+        "catalog_id": "cine-y-series-0165",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/AXNWHD"
       },
       {
         "name": "AXN Movies FHD",
@@ -6832,7 +6900,8 @@
       },
       {
         "name": "Calle 13",
-        "catalog_id": "cine-y-series-0169"
+        "catalog_id": "cine-y-series-0169",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/C13HD"
       },
       {
         "name": "Calle 13 FHD",
@@ -6856,7 +6925,8 @@
       },
       {
         "name": "Cosmo",
-        "catalog_id": "cine-y-series-0175"
+        "catalog_id": "cine-y-series-0175",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/COSMHD"
       },
       {
         "name": "Cosmo FHD",
@@ -6868,7 +6938,8 @@
       },
       {
         "name": "Star Channel",
-        "catalog_id": "cine-y-series-0178"
+        "catalog_id": "cine-y-series-0178",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/FOXHD"
       },
       {
         "name": "Star Channel FHD",
@@ -6916,7 +6987,8 @@
       },
       {
         "name": "Syfy",
-        "catalog_id": "cine-y-series-0190"
+        "catalog_id": "cine-y-series-0190",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SYFYHD"
       },
       {
         "name": "Syfy FHD",
@@ -6928,7 +7000,8 @@
       },
       {
         "name": "TCM",
-        "catalog_id": "cine-y-series-0193"
+        "catalog_id": "cine-y-series-0193",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TCMHD"
       },
       {
         "name": "TCM FHD",
@@ -6940,7 +7013,8 @@
       },
       {
         "name": "Warner TV",
-        "catalog_id": "cine-y-series-0196"
+        "catalog_id": "cine-y-series-0196",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TNTHD"
       },
       {
         "name": "Warner TV FHD",
