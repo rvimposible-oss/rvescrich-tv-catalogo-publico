@@ -16,36 +16,42 @@
       {
         "name": "La 1",
         "catalog_id": "tdt-0245",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TVEHD"
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 1",
         "catalog_id": "tdt-0578",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TVEHD"
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 1 HD",
-        "catalog_id": "tdt-0580"
+        "catalog_id": "tdt-0580",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 1 FHD",
-        "catalog_id": "tdt-0579"
+        "catalog_id": "tdt-0579",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 1 (-2h)",
-        "catalog_id": "tdt-0246"
+        "catalog_id": "tdt-0246",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 1 (opc.1)",
-        "catalog_id": "tdt-0247"
+        "catalog_id": "tdt-0247",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 1 (opc.2)",
-        "catalog_id": "tdt-0248"
+        "catalog_id": "tdt-0248",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 1 (opc.3)",
-        "catalog_id": "tdt-0249"
+        "catalog_id": "tdt-0249",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
         "name": "La 2",
@@ -61,32 +67,37 @@
       {
         "name": "La 2",
         "catalog_id": "tdt-0250",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/LA2HD"
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
       },
       {
         "name": "La 2",
         "catalog_id": "tdt-0581",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/LA2HD"
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
       },
       {
         "name": "La 2 HD",
-        "catalog_id": "tdt-0583"
+        "catalog_id": "tdt-0583",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
       },
       {
         "name": "La 2 FHD",
-        "catalog_id": "tdt-0582"
+        "catalog_id": "tdt-0582",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
       },
       {
         "name": "La 2 (-2h)",
-        "catalog_id": "tdt-0251"
+        "catalog_id": "tdt-0251",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
       },
       {
         "name": "La 2 (opc.1)",
-        "catalog_id": "tdt-0252"
+        "catalog_id": "tdt-0252",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
       },
       {
         "name": "La 2 (opc.2)",
-        "catalog_id": "tdt-0253"
+        "catalog_id": "tdt-0253",
+        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
       },
       {
         "name": "LA2_TOP",
