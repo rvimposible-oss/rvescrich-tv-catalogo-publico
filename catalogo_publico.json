@@ -206,31 +206,38 @@
       },
       {
         "name": "Telecinco",
-        "catalog_id": "tdt-0262"
+        "catalog_id": "tdt-0262",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
       },
       {
         "name": "Telecinco",
-        "catalog_id": "tdt-0639"
+        "catalog_id": "tdt-0639",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
       },
       {
         "name": "Telecinco HD",
-        "catalog_id": "tdt-0641"
+        "catalog_id": "tdt-0641",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
       },
       {
         "name": "Telecinco FHD",
-        "catalog_id": "tdt-0640"
+        "catalog_id": "tdt-0640",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
       },
       {
         "name": "Telecinco (-2h)",
-        "catalog_id": "tdt-0263"
+        "catalog_id": "tdt-0263",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
       },
       {
         "name": "Telecinco (opc.1)",
-        "catalog_id": "tdt-0264"
+        "catalog_id": "tdt-0264",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
       },
       {
         "name": "Telecinco (opc.2)",
-        "catalog_id": "tdt-0265"
+        "catalog_id": "tdt-0265",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
       },
       {
         "name": "TELECINCO_TOP",
@@ -259,23 +266,28 @@
       },
       {
         "name": "La Sexta HD",
-        "catalog_id": "tdt-0587"
+        "catalog_id": "tdt-0587",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
       },
       {
         "name": "La Sexta FHD",
-        "catalog_id": "tdt-0586"
+        "catalog_id": "tdt-0586",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
       },
       {
         "name": "La Sexta (-2h)",
-        "catalog_id": "tdt-0267"
+        "catalog_id": "tdt-0267",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
       },
       {
         "name": "La Sexta (opc.1)",
-        "catalog_id": "tdt-0268"
+        "catalog_id": "tdt-0268",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
       },
       {
         "name": "La Sexta (opc.2)",
-        "catalog_id": "tdt-0269"
+        "catalog_id": "tdt-0269",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
       },
       {
         "name": "LASEXTA_TOP",
@@ -584,7 +596,8 @@
       },
       {
         "name": "BE MAD",
-        "catalog_id": "tdt-0290"
+        "catalog_id": "tdt-0290",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r="
       },
       {
         "name": "BeMadTV",
@@ -592,27 +605,33 @@
       },
       {
         "name": "Be Mad",
-        "catalog_id": "tdt-0542"
+        "catalog_id": "tdt-0542",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r="
       },
       {
         "name": "Be Mad HD",
-        "catalog_id": "tdt-0544"
+        "catalog_id": "tdt-0544",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r="
       },
       {
         "name": "Be Mad FHD",
-        "catalog_id": "tdt-0543"
+        "catalog_id": "tdt-0543",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r="
       },
       {
         "name": "BE MAD (-2h)",
-        "catalog_id": "tdt-0291"
+        "catalog_id": "tdt-0291",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r="
       },
       {
         "name": "BE MAD (opc.1)",
-        "catalog_id": "tdt-0292"
+        "catalog_id": "tdt-0292",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r="
       },
       {
         "name": "BE MAD (opc.2)",
-        "catalog_id": "tdt-0293"
+        "catalog_id": "tdt-0293",
+        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vM2JjMTQ3MjI1OTk1NThmMC9vcmlnaW5hbC9DaGFubmVsX2xvZ28tQmVtYWQucG5n/single/200/200?r="
       },
       {
         "name": "DMAX",
@@ -657,19 +676,23 @@
       },
       {
         "name": "TRECE",
-        "catalog_id": "tdt-0335"
+        "catalog_id": "tdt-0335",
+        "logo": "https://graph.facebook.com/TRECEtves/picture?width=200&height=200"
       },
       {
         "name": "Trece",
-        "catalog_id": "tdt-0648"
+        "catalog_id": "tdt-0648",
+        "logo": "https://graph.facebook.com/TRECEtves/picture?width=200&height=200"
       },
       {
         "name": "Trece HD",
-        "catalog_id": "tdt-0515"
+        "catalog_id": "tdt-0515",
+        "logo": "https://graph.facebook.com/TRECEtves/picture?width=200&height=200"
       },
       {
         "name": "Trece FHD",
-        "catalog_id": "tdt-0514"
+        "catalog_id": "tdt-0514",
+        "logo": "https://graph.facebook.com/TRECEtves/picture?width=200&height=200"
       },
       {
         "name": "TR3CE (opc.1)",
@@ -695,15 +718,18 @@
       },
       {
         "name": "El Toro TV HD",
-        "catalog_id": "tdt-0564"
+        "catalog_id": "tdt-0564",
+        "logo": "https://graph.facebook.com/eltorotv.es/picture?width=200&height=200"
       },
       {
         "name": "El toro TV (opc.1)",
-        "catalog_id": "tdt-0302"
+        "catalog_id": "tdt-0302",
+        "logo": "https://graph.facebook.com/eltorotv.es/picture?width=200&height=200"
       },
       {
         "name": "El toro TV (opc.2)",
-        "catalog_id": "tdt-0303"
+        "catalog_id": "tdt-0303",
+        "logo": "https://graph.facebook.com/eltorotv.es/picture?width=200&height=200"
       },
       {
         "name": "RNE para todos",
@@ -2935,7 +2961,8 @@
       },
       {
         "name": "SOL Música",
-        "catalog_id": "tdt-0240"
+        "catalog_id": "tdt-0240",
+        "logo": "https://graph.facebook.com/solmusica/picture?width=200&height=200"
       },
       {
         "name": "TVE 2 MUSICA",
@@ -2996,23 +3023,28 @@
       },
       {
         "name": "Ten HD",
-        "catalog_id": "tdt-0488"
+        "catalog_id": "tdt-0488",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "Ten FHD",
-        "catalog_id": "tdt-0489"
+        "catalog_id": "tdt-0489",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "Ten (-2h)",
-        "catalog_id": "tdt-0285"
+        "catalog_id": "tdt-0285",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "Ten (opc.1)",
-        "catalog_id": "tdt-0286"
+        "catalog_id": "tdt-0286",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "Ten (opc.2)",
-        "catalog_id": "tdt-0287"
+        "catalog_id": "tdt-0287",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/TEN"
       },
       {
         "name": "DKISS",
@@ -3026,15 +3058,18 @@
       },
       {
         "name": "DKiss FHD",
-        "catalog_id": "tdt-0490"
+        "catalog_id": "tdt-0490",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DKISS"
       },
       {
         "name": "DKISS (opc.1)",
-        "catalog_id": "tdt-0298"
+        "catalog_id": "tdt-0298",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DKISS"
       },
       {
         "name": "DKISS (opc.2)",
-        "catalog_id": "tdt-0299"
+        "catalog_id": "tdt-0299",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DKISS"
       },
       {
         "name": "La1_Madrid",
@@ -3127,11 +3162,13 @@
       },
       {
         "name": "TV3",
-        "catalog_id": "tdt-0349"
+        "catalog_id": "tdt-0349",
+        "logo": "https://www.3cat.cat/_resources/logos/tv3_W.svg"
       },
       {
         "name": "Telemadrid",
-        "catalog_id": "tdt-0350"
+        "catalog_id": "tdt-0350",
+        "logo": "https://graph.facebook.com/telemadrid/picture?width=200&height=200"
       },
       {
         "name": "ETB1",
@@ -3239,11 +3276,13 @@
       },
       {
         "name": "TPA7",
-        "catalog_id": "tdt-0377"
+        "catalog_id": "tdt-0377",
+        "logo": "https://graph.facebook.com/RTPAoficial/picture?width=200&height=200"
       },
       {
         "name": "TVG",
-        "catalog_id": "tdt-0378"
+        "catalog_id": "tdt-0378",
+        "logo": "https://graph.facebook.com/CRTVG/picture?width=200&height=200"
       },
       {
         "name": "TVG2",
@@ -3375,11 +3414,13 @@
       },
       {
         "name": "Veo7 FHD",
-        "catalog_id": "tdt-0411"
+        "catalog_id": "tdt-0411",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VEO7HD"
       },
       {
         "name": "Veo7 HD",
-        "catalog_id": "tdt-0412"
+        "catalog_id": "tdt-0412",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/VEO7HD"
       },
       {
         "name": "Veo7",
@@ -3417,15 +3458,18 @@
       },
       {
         "name": "Andalucía Cocina",
-        "catalog_id": "tdt-0421"
+        "catalog_id": "tdt-0421",
+        "logo": "https://graph.facebook.com/canalandaluciacocina/picture?width=200&height=200"
       },
       {
         "name": "Andalucía Turismo",
-        "catalog_id": "tdt-0422"
+        "catalog_id": "tdt-0422",
+        "logo": "https://graph.facebook.com/CSurTurismo/picture?width=200&height=200"
       },
       {
         "name": "101TV Málaga",
-        "catalog_id": "tdt-0423"
+        "catalog_id": "tdt-0423",
+        "logo": "https://graph.facebook.com/101tvmalaga/picture?width=200&height=200"
       },
       {
         "name": "M95 TV Marbella",
@@ -3445,11 +3489,13 @@
       },
       {
         "name": "PTV Málaga",
-        "catalog_id": "tdt-0428"
+        "catalog_id": "tdt-0428",
+        "logo": "https://graph.facebook.com/PTVMalaga/picture?width=200&height=200"
       },
       {
         "name": "101TV Sevilla",
-        "catalog_id": "tdt-0429"
+        "catalog_id": "tdt-0429",
+        "logo": "https://graph.facebook.com/101TVSevilla/picture?width=200&height=200"
       },
       {
         "name": "TuyaTV La Janda",
@@ -3469,7 +3515,8 @@
       },
       {
         "name": "Diez TV Úbeda",
-        "catalog_id": "tdt-0434"
+        "catalog_id": "tdt-0434",
+        "logo": "https://graph.facebook.com/dieztv/picture?width=200&height=200"
       },
       {
         "name": "Diez TV Las Villas",
@@ -3493,19 +3540,23 @@
       },
       {
         "name": "PTV Granada",
-        "catalog_id": "tdt-0440"
+        "catalog_id": "tdt-0440",
+        "logo": "https://graph.facebook.com/PTVGranada/picture?width=200&height=200"
       },
       {
         "name": "Fuengirola TV",
-        "catalog_id": "tdt-0441"
+        "catalog_id": "tdt-0441",
+        "logo": "https://graph.facebook.com/fuengirolatvoficial/picture?width=200&height=200"
       },
       {
         "name": "PTV Sevilla",
-        "catalog_id": "tdt-0442"
+        "catalog_id": "tdt-0442",
+        "logo": "https://graph.facebook.com/SevillaPTV/picture?width=200&height=200"
       },
       {
         "name": "PTV Córdoba",
-        "catalog_id": "tdt-0443"
+        "catalog_id": "tdt-0443",
+        "logo": "https://graph.facebook.com/PTVCOR/picture?width=200&height=200"
       },
       {
         "name": "PTV Almería",
@@ -3521,7 +3572,8 @@
       },
       {
         "name": "Mírame TV",
-        "catalog_id": "tdt-0447"
+        "catalog_id": "tdt-0447",
+        "logo": "https://graph.facebook.com/mirametvcom/picture?width=200&height=200"
       },
       {
         "name": "Canal 4 Tenerife",
@@ -3533,11 +3585,13 @@
       },
       {
         "name": "RTV Mogán",
-        "catalog_id": "tdt-0450"
+        "catalog_id": "tdt-0450",
+        "logo": "https://graph.facebook.com/radiotelevisionmogan/picture?width=200&height=200"
       },
       {
         "name": "Lancelot TV",
-        "catalog_id": "tdt-0451"
+        "catalog_id": "tdt-0451",
+        "logo": "https://graph.facebook.com/LancelotTelevision/picture?width=200&height=200"
       },
       {
         "name": "Este Canal TV",
@@ -3545,15 +3599,18 @@
       },
       {
         "name": "La 7 (7RM)",
-        "catalog_id": "tdt-0453"
+        "catalog_id": "tdt-0453",
+        "logo": "https://graph.facebook.com/cyltv/picture?width=200&height=200"
       },
       {
         "name": "7TV Andalucía",
-        "catalog_id": "tdt-0454"
+        "catalog_id": "tdt-0454",
+        "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200"
       },
       {
         "name": "7TV Almería",
-        "catalog_id": "tdt-0455"
+        "catalog_id": "tdt-0455",
+        "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200"
       },
       {
         "name": "7TV Arcos",
@@ -3565,7 +3622,8 @@
       },
       {
         "name": "7TV Cádiz",
-        "catalog_id": "tdt-0458"
+        "catalog_id": "tdt-0458",
+        "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200"
       },
       {
         "name": "7TV Jerez",
@@ -3581,19 +3639,23 @@
       },
       {
         "name": "7TV Jaén",
-        "catalog_id": "tdt-0462"
+        "catalog_id": "tdt-0462",
+        "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200"
       },
       {
         "name": "7TV Málaga",
-        "catalog_id": "tdt-0463"
+        "catalog_id": "tdt-0463",
+        "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200"
       },
       {
         "name": "7TV Aljarafe",
-        "catalog_id": "tdt-0464"
+        "catalog_id": "tdt-0464",
+        "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200"
       },
       {
         "name": "7TV Sevilla",
-        "catalog_id": "tdt-0465"
+        "catalog_id": "tdt-0465",
+        "logo": "https://graph.facebook.com/7TelevisionAndalucia/picture?width=200&height=200"
       },
       {
         "name": "Esport3",
@@ -3609,7 +3671,8 @@
       },
       {
         "name": "3CatInfo (3/24)",
-        "catalog_id": "tdt-0469"
+        "catalog_id": "tdt-0469",
+        "logo": "https://www.3cat.cat/_resources/logos/3catinfo_W.svg"
       },
       {
         "name": "Canal Sur",
@@ -3617,23 +3680,28 @@
       },
       {
         "name": "Aragón TV",
-        "catalog_id": "tdt-0471"
+        "catalog_id": "tdt-0471",
+        "logo": "https://graph.facebook.com/AragonTV/picture?width=200&height=200"
       },
       {
         "name": "TV3",
-        "catalog_id": "tdt-0472"
+        "catalog_id": "tdt-0472",
+        "logo": "https://www.3cat.cat/_resources/logos/tv3_W.svg"
       },
       {
         "name": "À Punt",
-        "catalog_id": "tdt-0473"
+        "catalog_id": "tdt-0473",
+        "logo": "https://graph.facebook.com/apuntmedia/picture?width=200&height=200"
       },
       {
         "name": "LaOtra",
-        "catalog_id": "tdt-0474"
+        "catalog_id": "tdt-0474",
+        "logo": "https://pbs.twimg.com/profile_images/1279727978268839938/jSZUiboT_200x200.jpg"
       },
       {
         "name": "TVG",
-        "catalog_id": "tdt-0475"
+        "catalog_id": "tdt-0475",
+        "logo": "https://graph.facebook.com/CRTVG/picture?width=200&height=200"
       },
       {
         "name": "tvG2",
@@ -3645,7 +3713,8 @@
       },
       {
         "name": "Televisión Canaria",
-        "catalog_id": "tdt-0478"
+        "catalog_id": "tdt-0478",
+        "logo": "https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200"
       },
       {
         "name": "Sal TV",
@@ -3657,11 +3726,13 @@
       },
       {
         "name": "ETB 1",
-        "catalog_id": "tdt-0481"
+        "catalog_id": "tdt-0481",
+        "logo": "https://images14.eitb.eus/multimedia/recursos/app_nahieran/logos/v3/Telebista/etb1/Negativo.svg"
       },
       {
         "name": "ETB 2",
-        "catalog_id": "tdt-0482"
+        "catalog_id": "tdt-0482",
+        "logo": "https://images14.eitb.eus/multimedia/recursos/app_nahieran/logos/v3/Telebista/etb2/Negativo.svg"
       },
       {
         "name": "ETB 3",
@@ -3677,7 +3748,8 @@
       },
       {
         "name": "Telemadrid",
-        "catalog_id": "tdt-0486"
+        "catalog_id": "tdt-0486",
+        "logo": "https://graph.facebook.com/telemadrid/picture?width=200&height=200"
       },
       {
         "name": "Andalucía TV",
@@ -3875,11 +3947,13 @@
       },
       {
         "name": "Comedy Central FHD",
-        "catalog_id": "tdt-0554"
+        "catalog_id": "tdt-0554",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/COCEHD"
       },
       {
         "name": "Comedy Central HD",
-        "catalog_id": "tdt-0555"
+        "catalog_id": "tdt-0555",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/COCEHD"
       },
       {
         "name": "Dark",
@@ -3900,11 +3974,13 @@
       },
       {
         "name": "Eurosport 1 FHD",
-        "catalog_id": "tdt-0568"
+        "catalog_id": "tdt-0568",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ESPHD"
       },
       {
         "name": "Eurosport 1 HD",
-        "catalog_id": "tdt-0569"
+        "catalog_id": "tdt-0569",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/ESPHD"
       },
       {
         "name": "Eurosport 2",
@@ -3913,11 +3989,13 @@
       },
       {
         "name": "Eurosport 2 FHD",
-        "catalog_id": "tdt-0571"
+        "catalog_id": "tdt-0571",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/EUS2HD"
       },
       {
         "name": "Eurosport 2 HD",
-        "catalog_id": "tdt-0572"
+        "catalog_id": "tdt-0572",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/EUS2HD"
       },
       {
         "name": "Gol Play",
@@ -4054,11 +4132,13 @@
       },
       {
         "name": "MTV FHD",
-        "catalog_id": "tdt-0619"
+        "catalog_id": "tdt-0619",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MTV"
       },
       {
         "name": "MTV HD",
-        "catalog_id": "tdt-0620"
+        "catalog_id": "tdt-0620",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MTV"
       },
       {
         "name": "Multideporte",
@@ -4086,15 +4166,18 @@
       },
       {
         "name": "Real Madrid TV",
-        "catalog_id": "tdt-0633"
+        "catalog_id": "tdt-0633",
+        "logo": "https://graph.facebook.com/RealMadrid/picture?width=200&height=200"
       },
       {
         "name": "Real Madrid TV FHD",
-        "catalog_id": "tdt-0634"
+        "catalog_id": "tdt-0634",
+        "logo": "https://graph.facebook.com/RealMadrid/picture?width=200&height=200"
       },
       {
         "name": "Real Madrid TV HD",
-        "catalog_id": "tdt-0635"
+        "catalog_id": "tdt-0635",
+        "logo": "https://graph.facebook.com/RealMadrid/picture?width=200&height=200"
       },
       {
         "name": "Sevilla FC TV",
