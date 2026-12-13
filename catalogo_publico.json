@@ -4293,6 +4293,37 @@
         "catalog_id": "para-los-peques-0001"
       },
       {
+        "name": "Boing",
+        "catalog_id": "para-los-peques-0011",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
+      },
+      {
+        "name": "Boing (opc.1)",
+        "catalog_id": "para-los-peques-0012"
+      },
+      {
+        "name": "Boing (opc.2)",
+        "catalog_id": "para-los-peques-0013"
+      },
+      {
+        "name": "Boing",
+        "catalog_id": "para-los-peques-0033",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
+      },
+      {
+        "name": "Boing HD",
+        "catalog_id": "para-los-peques-0038"
+      },
+      {
+        "name": "Boing FHD",
+        "catalog_id": "para-los-peques-0039"
+      },
+      {
+        "name": "Boing",
+        "catalog_id": "para-los-peques-0043",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
+      },
+      {
         "name": "Clan",
         "id": "Clan.TV",
         "epgid": "Clan.TV",
@@ -4302,6 +4333,40 @@
         "starover": "stream",
         "internacional": "false",
         "catalog_id": "para-los-peques-0002"
+      },
+      {
+        "name": "Clan TVE",
+        "catalog_id": "para-los-peques-0014",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/CLANHD"
+      },
+      {
+        "name": "Clan TVE (-2h)",
+        "catalog_id": "para-los-peques-0015"
+      },
+      {
+        "name": "Clan TVE (opc.1)",
+        "catalog_id": "para-los-peques-0016"
+      },
+      {
+        "name": "Clan TVE (opc.2)",
+        "catalog_id": "para-los-peques-0017"
+      },
+      {
+        "name": "Clan_HD",
+        "catalog_id": "para-los-peques-0032"
+      },
+      {
+        "name": "Clan TVE HD",
+        "catalog_id": "para-los-peques-0040"
+      },
+      {
+        "name": "Clan TVE",
+        "catalog_id": "para-los-peques-0044",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/CLANHD"
+      },
+      {
+        "name": "Clan TVE FHD",
+        "catalog_id": "para-los-peques-0045"
       },
       {
         "name": "Kidz",
@@ -4324,6 +4389,10 @@
         "starover": "",
         "internacional": "false",
         "catalog_id": "para-los-peques-0004"
+      },
+      {
+        "name": "SX3",
+        "catalog_id": "para-los-peques-0037"
       },
       {
         "name": "TVG Xabarín",
@@ -4375,34 +4444,8 @@
         "catalog_id": "para-los-peques-0010"
       },
       {
-        "name": "Boing",
-        "catalog_id": "para-los-peques-0011",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
-      },
-      {
-        "name": "Boing (opc.1)",
-        "catalog_id": "para-los-peques-0012"
-      },
-      {
-        "name": "Boing (opc.2)",
-        "catalog_id": "para-los-peques-0013"
-      },
-      {
-        "name": "Clan TVE",
-        "catalog_id": "para-los-peques-0014",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/CLANHD"
-      },
-      {
-        "name": "Clan TVE (-2h)",
-        "catalog_id": "para-los-peques-0015"
-      },
-      {
-        "name": "Clan TVE (opc.1)",
-        "catalog_id": "para-los-peques-0016"
-      },
-      {
-        "name": "Clan TVE (opc.2)",
-        "catalog_id": "para-los-peques-0017"
+        "name": "BABYTV",
+        "catalog_id": "para-los-peques-0035"
       },
       {
         "name": "Disney Channel",
@@ -4422,12 +4465,28 @@
         "catalog_id": "para-los-peques-0021"
       },
       {
+        "name": "DISNEY_CHANNEL",
+        "catalog_id": "para-los-peques-0034"
+      },
+      {
         "name": "Disney Junior",
         "catalog_id": "para-los-peques-0022"
       },
       {
         "name": "Disney Junior (-2h)",
         "catalog_id": "para-los-peques-0023"
+      },
+      {
+        "name": "Disney Junior HD",
+        "catalog_id": "para-los-peques-0041"
+      },
+      {
+        "name": "Disney Junior",
+        "catalog_id": "para-los-peques-0046"
+      },
+      {
+        "name": "Disney Junior FHD",
+        "catalog_id": "para-los-peques-0047"
       },
       {
         "name": "Enfamilia",
@@ -4446,6 +4505,10 @@
         "catalog_id": "para-los-peques-0027"
       },
       {
+        "name": "Lollykids",
+        "catalog_id": "para-los-peques-0036"
+      },
+      {
         "name": "Nick Jr. (opc.1)",
         "catalog_id": "para-los-peques-0028"
       },
@@ -4454,92 +4517,8 @@
         "catalog_id": "para-los-peques-0029"
       },
       {
-        "name": "Nickelodeon (opc.1)",
-        "catalog_id": "para-los-peques-0030"
-      },
-      {
-        "name": "Nickelodeon (opc.2)",
-        "catalog_id": "para-los-peques-0031"
-      },
-      {
-        "name": "Clan_HD",
-        "catalog_id": "para-los-peques-0032"
-      },
-      {
-        "name": "Boing",
-        "catalog_id": "para-los-peques-0033",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
-      },
-      {
-        "name": "DISNEY_CHANNEL",
-        "catalog_id": "para-los-peques-0034"
-      },
-      {
-        "name": "BABYTV",
-        "catalog_id": "para-los-peques-0035"
-      },
-      {
-        "name": "Lollykids",
-        "catalog_id": "para-los-peques-0036"
-      },
-      {
-        "name": "SX3",
-        "catalog_id": "para-los-peques-0037"
-      },
-      {
-        "name": "Boing HD",
-        "catalog_id": "para-los-peques-0038"
-      },
-      {
-        "name": "Boing FHD",
-        "catalog_id": "para-los-peques-0039"
-      },
-      {
-        "name": "Clan TVE HD",
-        "catalog_id": "para-los-peques-0040"
-      },
-      {
-        "name": "Disney Junior HD",
-        "catalog_id": "para-los-peques-0041"
-      },
-      {
         "name": "Nick Jr HD",
         "catalog_id": "para-los-peques-0042"
-      },
-      {
-        "name": "Boing",
-        "catalog_id": "para-los-peques-0043",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/BOINHD"
-      },
-      {
-        "name": "Clan TVE",
-        "catalog_id": "para-los-peques-0044",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/CLANHD"
-      },
-      {
-        "name": "Clan TVE FHD",
-        "catalog_id": "para-los-peques-0045"
-      },
-      {
-        "name": "Disney Junior",
-        "catalog_id": "para-los-peques-0046"
-      },
-      {
-        "name": "Disney Junior FHD",
-        "catalog_id": "para-los-peques-0047"
-      },
-      {
-        "name": "DreamWorks",
-        "catalog_id": "para-los-peques-0048",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DWSPHD"
-      },
-      {
-        "name": "DreamWorks FHD",
-        "catalog_id": "para-los-peques-0049"
-      },
-      {
-        "name": "DreamWorks HD",
-        "catalog_id": "para-los-peques-0050"
       },
       {
         "name": "Nick Jr",
@@ -4548,6 +4527,14 @@
       {
         "name": "Nick Jr FHD",
         "catalog_id": "para-los-peques-0052"
+      },
+      {
+        "name": "Nickelodeon (opc.1)",
+        "catalog_id": "para-los-peques-0030"
+      },
+      {
+        "name": "Nickelodeon (opc.2)",
+        "catalog_id": "para-los-peques-0031"
       },
       {
         "name": "Nickelodeon",
@@ -4561,6 +4548,19 @@
       {
         "name": "Nickelodeon HD",
         "catalog_id": "para-los-peques-0055"
+      },
+      {
+        "name": "DreamWorks",
+        "catalog_id": "para-los-peques-0048",
+        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/DWSPHD"
+      },
+      {
+        "name": "DreamWorks FHD",
+        "catalog_id": "para-los-peques-0049"
+      },
+      {
+        "name": "DreamWorks HD",
+        "catalog_id": "para-los-peques-0050"
       }
     ]
   },
