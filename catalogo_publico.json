@@ -5699,6 +5699,16 @@
       {
         "name": "DAZN La Liga F 5 HD",
         "catalog_id": "dazn-0146"
+      },
+      {
+        "name": "SKY SPORT  LA LIGA",
+        "catalog_id": "dazn-0155",
+        "logo": "http://iptvposter.xperfil.shop/poster/sky-sport.png"
+      },
+      {
+        "name": "DAZN LIGA",
+        "catalog_id": "dazn-0156",
+        "logo": "https://jungle-team.com/movistar-dazn-laliga/dazn-laliganuevo/"
       }
     ]
   },
