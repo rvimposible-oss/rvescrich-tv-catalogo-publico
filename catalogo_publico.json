@@ -19,38 +19,8 @@
         "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
-        "name": "La 1",
-        "catalog_id": "tdt-0578",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
-      },
-      {
-        "name": "La 1 HD",
-        "catalog_id": "tdt-0580",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
-      },
-      {
-        "name": "La 1 FHD",
-        "catalog_id": "tdt-0579",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
-      },
-      {
         "name": "La 1 (-2h)",
         "catalog_id": "tdt-0246",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
-      },
-      {
-        "name": "La 1 (opc.1)",
-        "catalog_id": "tdt-0247",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
-      },
-      {
-        "name": "La 1 (opc.2)",
-        "catalog_id": "tdt-0248",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
-      },
-      {
-        "name": "La 1 (opc.3)",
-        "catalog_id": "tdt-0249",
         "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la1_nac.svg"
       },
       {
@@ -65,107 +35,20 @@
         "catalog_id": "tdt-0002"
       },
       {
-        "name": "La 2",
-        "catalog_id": "tdt-0250",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
-      },
-      {
-        "name": "La 2",
-        "catalog_id": "tdt-0581",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
-      },
-      {
-        "name": "La 2 HD",
-        "catalog_id": "tdt-0583",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
-      },
-      {
-        "name": "La 2 FHD",
-        "catalog_id": "tdt-0582",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
-      },
-      {
-        "name": "La 2 (-2h)",
-        "catalog_id": "tdt-0251",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
-      },
-      {
-        "name": "La 2 (opc.1)",
-        "catalog_id": "tdt-0252",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
-      },
-      {
-        "name": "La 2 (opc.2)",
-        "catalog_id": "tdt-0253",
-        "logo": "https://img2.rtve.es/css/rtve.directos/logos_cadenas/tv-la2_nac.svg"
-      },
-      {
         "name": "LA2_TOP",
         "catalog_id": "tdt-0313"
-      },
-      {
-        "name": "Antena 3",
-        "catalog_id": "tdt-0254",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/A3HD"
-      },
-      {
-        "name": "Antena 3",
-        "catalog_id": "tdt-0538",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/A3HD"
-      },
-      {
-        "name": "Antena 3 HD",
-        "catalog_id": "tdt-0540"
-      },
-      {
-        "name": "Antena 3 FHD",
-        "catalog_id": "tdt-0539"
       },
       {
         "name": "Antena 3 (-2h)",
         "catalog_id": "tdt-0255"
       },
       {
-        "name": "Antena 3 (opc.1)",
-        "catalog_id": "tdt-0256"
-      },
-      {
-        "name": "Antena 3 (opc.2)",
-        "catalog_id": "tdt-0257"
-      },
-      {
         "name": "ANTENA3_TOP",
         "catalog_id": "tdt-0314"
       },
       {
-        "name": "Cuatro",
-        "catalog_id": "tdt-0258",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/C4HD"
-      },
-      {
-        "name": "Cuatro",
-        "catalog_id": "tdt-0556",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/C4HD"
-      },
-      {
-        "name": "Cuatro HD",
-        "catalog_id": "tdt-0558"
-      },
-      {
-        "name": "Cuatro FHD",
-        "catalog_id": "tdt-0557"
-      },
-      {
         "name": "Cuatro (-2h)",
         "catalog_id": "tdt-0259"
-      },
-      {
-        "name": "Cuatro (opc.1)",
-        "catalog_id": "tdt-0260"
-      },
-      {
-        "name": "Cuatro (opc.2)",
-        "catalog_id": "tdt-0261"
       },
       {
         "name": "CUATRO_TOP",
@@ -1076,17 +959,6 @@
         "catalog_id": "tdt-0094"
       },
       {
-        "name": "RTVE Cocina",
-        "id": "RTVE_Cocina.TV",
-        "epgid": "RTVE_Cocina.TV",
-        "group": "Temáticos RTVE",
-        "logo": "https://css2.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.svg",
-        "logocolor": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
-        "starover": "",
-        "internacional": "false",
-        "catalog_id": "tdt-0095"
-      },
-      {
         "name": "RTVE Cuéntame",
         "id": "RTVE_Cuentame.TV",
         "epgid": "RTVE_Cuentame.TV",
@@ -1180,16 +1052,6 @@
         "starover": "",
         "internacional": "true",
         "catalog_id": "tdt-0111"
-      },
-      {
-        "name": "Andalucía Cocina",
-        "id": "AndaluciaCocina",
-        "epgid": "AndaluciaCocina",
-        "group": "Andalucía",
-        "logo": "https://graph.facebook.com/canalandaluciacocina/picture?width=200&height=200",
-        "starover": "",
-        "internacional": "true",
-        "catalog_id": "tdt-0112"
       },
       {
         "name": "Andalucía Turismo",
@@ -2729,11 +2591,6 @@
         "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/MEZZHD"
       },
       {
-        "name": "Andalucía Cocina",
-        "catalog_id": "tdt-0421",
-        "logo": "https://graph.facebook.com/canalandaluciacocina/picture?width=200&height=200"
-      },
-      {
         "name": "Andalucía Turismo",
         "catalog_id": "tdt-0422",
         "logo": "https://graph.facebook.com/CSurTurismo/picture?width=200&height=200"
@@ -3028,10 +2885,6 @@
         "catalog_id": "tdt-0487"
       },
       {
-        "name": "Canal Cocina HD",
-        "catalog_id": "tdt-0493"
-      },
-      {
         "name": "LaLiga Replay info FHD",
         "catalog_id": "tdt-0496"
       },
@@ -3183,18 +3036,6 @@
       {
         "name": "Betis TV FHD",
         "catalog_id": "tdt-0545"
-      },
-      {
-        "name": "Canal Cocina",
-        "catalog_id": "tdt-0546"
-      },
-      {
-        "name": "Canal Cocina 4K",
-        "catalog_id": "tdt-0547"
-      },
-      {
-        "name": "Canal Cocina FHD",
-        "catalog_id": "tdt-0548"
       },
       {
         "name": "Canal Decasa",
@@ -3535,6 +3376,36 @@
       {
         "name": "2RFEF 13 HD",
         "catalog_id": "tdt-0664"
+      },
+      {
+        "name": "Alcarria TV",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0014"
+      },
+      {
+        "name": "Nesting TV",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0016"
+      },
+      {
+        "name": "Afortunadas TV",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0017"
+      },
+      {
+        "name": "Party Tyme Karaoke Int.",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0018"
+      },
+      {
+        "name": "Durangaldeko Telebista",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0020"
+      },
+      {
+        "name": "50TV",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0022"
       }
     ]
   },
@@ -3799,6 +3670,16 @@
       {
         "name": "DreamWorks HD",
         "catalog_id": "para-los-peques-0050"
+      },
+      {
+        "name": "Toon Goggles",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0015"
+      },
+      {
+        "name": "DuckTV",
+        "extension": "m3u8",
+        "catalog_id": "movistar-0021"
       }
     ]
   },
@@ -3869,46 +3750,6 @@
         "name": "L∆ LlG∆_TV 2 HDR |Orange|",
         "extension": "m3u8",
         "catalog_id": "movistar-0013"
-      },
-      {
-        "name": "Alcarria TV",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0014"
-      },
-      {
-        "name": "Toon Goggles",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0015"
-      },
-      {
-        "name": "Nesting TV",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0016"
-      },
-      {
-        "name": "Afortunadas TV",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0017"
-      },
-      {
-        "name": "Party Tyme Karaoke Int.",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0018"
-      },
-      {
-        "name": "Durangaldeko Telebista",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0020"
-      },
-      {
-        "name": "DuckTV",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0021"
-      },
-      {
-        "name": "50TV",
-        "extension": "m3u8",
-        "catalog_id": "movistar-0022"
       },
       {
         "name": "M+ Baloncesto 3",
@@ -5417,6 +5258,48 @@
       {
         "name": "Odisea HD",
         "catalog_id": "documentales-0127"
+      },
+      {
+        "name": "RTVE Cocina",
+        "id": "RTVE_Cocina.TV",
+        "epgid": "RTVE_Cocina.TV",
+        "group": "Temáticos RTVE",
+        "logo": "https://css2.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.svg",
+        "logocolor": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
+        "starover": "",
+        "internacional": "false",
+        "catalog_id": "tdt-0095"
+      },
+      {
+        "name": "Andalucía Cocina",
+        "id": "AndaluciaCocina",
+        "epgid": "AndaluciaCocina",
+        "group": "Andalucía",
+        "logo": "https://graph.facebook.com/canalandaluciacocina/picture?width=200&height=200",
+        "starover": "",
+        "internacional": "true",
+        "catalog_id": "tdt-0112"
+      },
+      {
+        "name": "Andalucía Cocina",
+        "catalog_id": "tdt-0421",
+        "logo": "https://graph.facebook.com/canalandaluciacocina/picture?width=200&height=200"
+      },
+      {
+        "name": "Canal Cocina HD",
+        "catalog_id": "tdt-0493"
+      },
+      {
+        "name": "Canal Cocina",
+        "catalog_id": "tdt-0546"
+      },
+      {
+        "name": "Canal Cocina 4K",
+        "catalog_id": "tdt-0547"
+      },
+      {
+        "name": "Canal Cocina FHD",
+        "catalog_id": "tdt-0548"
       }
     ]
   },
