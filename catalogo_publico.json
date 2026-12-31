@@ -55,26 +55,6 @@
         "catalog_id": "tdt-0315"
       },
       {
-        "name": "Telecinco",
-        "catalog_id": "tdt-0262",
-        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
-      },
-      {
-        "name": "Telecinco",
-        "catalog_id": "tdt-0639",
-        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
-      },
-      {
-        "name": "Telecinco HD",
-        "catalog_id": "tdt-0641",
-        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
-      },
-      {
-        "name": "Telecinco FHD",
-        "catalog_id": "tdt-0640",
-        "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
-      },
-      {
         "name": "Telecinco (-2h)",
         "catalog_id": "tdt-0263",
         "logo": "https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/aHR0cHM6Ly9kYW0uY2xvdWQubWVkaWFzZXQubmV0L20vNzhhZjI1Yjg5N2IwNDg3MS9vcmlnaW5hbC9DaGFubmVsX2xvZ28tVGVsZWNpbmNvLnBuZw/single/200/200?r="
@@ -94,57 +74,12 @@
         "catalog_id": "tdt-0316"
       },
       {
-        "name": "La Sexta",
-        "catalog_id": "tdt-0266",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
-      },
-      {
-        "name": "La Sexta",
-        "catalog_id": "tdt-0585",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
-      },
-      {
-        "name": "La Sexta HD",
-        "catalog_id": "tdt-0587",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
-      },
-      {
-        "name": "La Sexta FHD",
-        "catalog_id": "tdt-0586",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
-      },
-      {
-        "name": "La Sexta (-2h)",
-        "catalog_id": "tdt-0267",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
-      },
-      {
-        "name": "La Sexta (opc.1)",
-        "catalog_id": "tdt-0268",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
-      },
-      {
-        "name": "La Sexta (opc.2)",
-        "catalog_id": "tdt-0269",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/SEXTHD"
-      },
-      {
         "name": "LASEXTA_TOP",
         "catalog_id": "tdt-0317"
       },
       {
-        "name": "Neox",
-        "catalog_id": "tdt-0276",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NEOXHD"
-      },
-      {
         "name": "NEOX",
         "catalog_id": "tdt-0322",
-        "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NEOXHD"
-      },
-      {
-        "name": "Neox",
-        "catalog_id": "tdt-0627",
         "logo": "https://www.movistarplus.es/recorte/m-DP/modmarcas/NEOXHD"
       },
       {
